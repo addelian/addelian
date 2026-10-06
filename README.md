@@ -2,7 +2,7 @@
 
 ### Current pastimes ⌚
 
-- spending time with our one-year-old 👶
+- spending time with our two-year-old 👶
 - developing [plots.club](https://plots.club), a comfy community web site. Let me know if you want an invite to the pilot site! 🗺
 - sporadic contributions to [my blog](https://bygones.bearblog.dev) 📓
 - forever chipping away at my [reading backlog](https://www.goodreads.com/nic2571) 📚
